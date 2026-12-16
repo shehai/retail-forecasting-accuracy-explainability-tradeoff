@@ -33,7 +33,7 @@ Cell 3 trains the models (accuracy).
 Cell 4 computes the SHAP metrics and defines window_chunks and bg_sample.
 Cell 5 does the Pareto analysis and Figure 4.1.
 
-2. Second script: src/thesis_expansion_v2.py. Run it in the same session after the notebook, because it needs df, train_data, val_data, test_data, features_full, features_mitigated, target, SEED, bg_sample, window_chunks.
+2. Second script: src/thesis_expansion_v2.py. Run it in the same session after the notebook, because it needs df, train_data, val_data, test_data, features_full, features_mitigated, target, SEED, bg_sample, window_chunks. This code also include in the first notebook right after the cell 5.
 
 It saves progress to partial_results.pkl and can be resumed.
 Set n_rep=2 for a quick test; the thesis run uses n_rep=10.
