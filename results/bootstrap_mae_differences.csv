@@ -1,0 +1,9 @@
+Comparison,Mean_diff_USD,CI_low,CI_high
+LightGBM(A) - RandomForest(A),35.01,12.54,57.65
+RandomForest(B) - RandomForest(A),354.44,233.62,484.19
+RandomForest(C) - RandomForest(B),-292.13,-406.19,-182.71
+RandomForest(D) - RandomForest(B),-336.56,-457.55,-223.13
+RandomForest(C) - RandomForest(A),62.11,44.84,81.18
+RandomForest(D) - RandomForest(A),14.46,4.33,26.88
+LightGBM(C) - LightGBM(A),68.52,54.21,82.43
+LightGBM(D) - LightGBM(A),23.05,13.4,33.95

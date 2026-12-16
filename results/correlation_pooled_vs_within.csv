@@ -1,0 +1,7 @@
+Pair,Pooled_r,Mean_within_series_r,Difference
+Lag_1 vs Lag_52,0.9327,0.3319,0.6008
+Lag_1 vs Lag_2,0.9483,0.4707,0.4776
+Lag_1 vs Rolling_Mean_4,0.9749,0.6801,0.2948
+Lag_4 vs Rolling_Mean_4,0.9752,0.686,0.2892
+Lag_13 vs Rolling_Mean_13,0.9341,0.3678,0.5663
+Lag_52 vs Rolling_Mean_4,0.9464,0.2979,0.6485

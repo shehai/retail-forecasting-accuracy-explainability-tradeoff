@@ -1,0 +1,13 @@
+Condition,Model,Test_MAE,Stability_Mean,Pareto_optimal
+A: Full,Ridge,1421.26,0.9542,False
+A: Full,Random Forest,1259.51,0.9631,True
+A: Full,LightGBM,1294.71,0.9679,False
+B: Mitigated,Ridge,1764.15,0.8655,False
+B: Mitigated,Random Forest,1612.09,0.9366,False
+B: Mitigated,LightGBM,1568.51,0.9394,False
+C: B + Lag_52,Ridge,1459.99,0.9782,True
+C: B + Lag_52,Random Forest,1321.61,0.9694,False
+C: B + Lag_52,LightGBM,1363.34,0.8955,False
+D: Domain-aware,Ridge,1423.77,0.886,False
+D: Domain-aware,Random Forest,1273.62,0.9727,True
+D: Domain-aware,LightGBM,1317.64,0.9573,False
